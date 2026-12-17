@@ -1,0 +1,15 @@
+HOTEL QUELUZ - COMO PUBLICAR
+
+1. Quando o dominio estiver pronto, troque o marcador em todos os arquivos.
+   Exemplo (Linux/Mac), dentro da pasta queluz, com o dominio real no lugar de www.hotelqueluz.com.br:
+   sed -i 's#https://www.SEUDOMINIO.com.br#https://www.hotelqueluz.com.br#g' index.html sitemap.xml robots.txt
+   No Windows: abra index.html, sitemap.xml e robots.txt no editor e use Localizar e Substituir.
+2. Publique o CONTEUDO da pasta na raiz da hospedagem (nao o ZIP).
+3. Envie https://SEU-DOMINIO/sitemap.xml no Google Search Console.
+4. Depoimentos: vieram do Planet of Hotels. Confirme se pode usa-los e, se possivel, troque por avaliacoes com autorizacao do hospede.
+
+5. PREVIA DO LINK (WhatsApp, Instagram, Facebook, LinkedIn):
+   A imagem assets/img/og.jpg (1200x630) e as tags Open Graph ja estao prontas.
+   A previa so funciona com o site ONLINE no dominio real, depois de trocar SEUDOMINIO (passo 1).
+   Se o WhatsApp mostrar previa antiga ou vazia, o link ficou em cache: abra https://developers.facebook.com/tools/debug/
+   cole o link do site e clique em "Coletar novamente". Depois envie o link de novo.
